@@ -1,0 +1,13 @@
+# Can Sucuoğlu
+
+> Data scientist and co-founder of Studio 2263, a data and design studio in Brooklyn. He builds spatial analyses, maps, data portals, and reports for researchers, agencies, and non-profits.
+
+The portfolio renders its content in the browser with JavaScript. Read the plain-markdown biography below instead of crawling the rendered pages.
+
+## Biography
+
+- [Full biography](https://cankadir.github.io/mysite/content/bio.md): Can's background, current work, and recent projects, in markdown.
+
+## CV
+
+- [Curriculum vitae](https://cankadir.github.io/mysite/cv.html): education, professional experience, recent projects, teaching, awards, and publications.

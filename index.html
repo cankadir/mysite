@@ -1,20 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Can Sucuoğlu — Data, maps, and design</title>
+    <meta
+      name="description"
+      content="Can Sucuoğlu is an architect and designer building maps, data visualizations, and public data platforms for environmental organizations, agencies, and cultural institutions."
+    />
+    <meta name="theme-color" content="#008080" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="content/bio.md"
+      title="Biography"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width,initial-scale=1'>
+    <header class="site-head">
+      <div class="menu">
+        <a class="brand-circle" href="./" aria-label="Home"></a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="./" aria-current="page">Work</a>
+          <a href="cv.html">CV and Bio</a>
+        </nav>
+      </div>
+    </header>
 
-    <title>Can's Work</title>
+    <main id="main" class="container">
+      <section class="content">
+        <div class="content-heading" id="about-heading"></div>
+        <div class="column column-right" id="about-copy">
+          <p class="notice">Loading introduction…</p>
+        </div>
+        <div class="column column-left" id="about-side"></div>
+      </section>
 
-    <link rel='icon' type='image/png' href='/mysite/favicon.png'>
-    <link rel='stylesheet' href='/mysite/global.css'>
-    <link rel='stylesheet' href='/mysite/build/bundle.css'>
+      <section class="project-panel" id="project-panel" hidden>
+        <div class="project-panel-inner">
+          <div class="project-inner">
+            <div class="project-heading">
+              <h3 id="project-title"></h3>
+              <button
+                class="project-close"
+                type="button"
+                aria-label="Close project"
+              >
+                ✖
+              </button>
+            </div>
+            <div class="project-main">
+              <div class="project-text" id="project-text"></div>
+              <div class="items" id="project-facts"></div>
+            </div>
+            <div class="photo">
+              <button
+                class="custom-arrow custom-arrow-prev"
+                type="button"
+                aria-label="Previous image"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <div class="photo-track" id="project-photos"></div>
+              <button
+                class="custom-arrow custom-arrow-next"
+                type="button"
+                aria-label="Next image"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <script defer src='/mysite/build/bundle.js'></script>
-</head>
+      <hr class="works-rule" />
 
-<body>
-</body>
+      <h2 class="works-title">Selected Works</h2>
 
+      <div class="grid-container" id="work">
+        <p class="notice">Loading work…</p>
+      </div>
+      <noscript>
+        <p class="notice">This site loads project content with JavaScript.</p>
+      </noscript>
+    </main>
+
+    <footer class="site-foot">
+      <p>© <span id="year"></span> Can Sucuoğlu</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
 </html>
