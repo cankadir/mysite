@@ -11,7 +11,7 @@ link_label: Open the web application
 types: Public Data Platforms, Cartography & Data Visualization, Spatial Analysis & Data Science
 thumb: assets/projects/sdat/thumb.webp
 ---
-The School District Profiles for Housing Mobility Programs web application was developed for the Poverty & Race Research Action Council. It standardizes public demographic and educational datasets across US school districts. A comprehensive list of variables is precomputed and made accessible as new geographies are processed by Opportunity Zones. Because each region defines its areas of interest differently, we designed a semi-automated data pipeline that takes human input via Jupyter notebooks to prepare these custom geographies.
+We built a web application for the Poverty & Race Research Action Council that brings public demographic and education data into a common format across U.S. school districts. A comprehensive list of variables is precomputed and made accessible as new geographies are processed by Opportunity Zones. Because each region defines its areas of interest differently, we designed a semi-automated data pipeline that takes human input via Jupyter notebooks to prepare these custom geographies.
 
 The application offers a quick glance at key metrics in the browser and generates detailed, printable reports on request, accommodating agencies that still rely on physical copies for their day-to-day activities.
 

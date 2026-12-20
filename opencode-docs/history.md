@@ -109,6 +109,18 @@
   Removed raw PNGs.
 - Added `trueblock.md` to `content/projects.json` (manifest now 16).
 
+## 2026-12-20 — Connected by Water image updates
+
+- Converted three new stacked grid map details to `05.webp`–`07.webp` (1200 px max, WebP
+  q74), removed PNGs, and added them to `content/projects/connected-by-water.md`.
+
+## 2026-12-20 — New project: Numina
+
+- Converted the six Numina images in alphabetical order to `01.webp`–`06.webp` (1200 px max,
+  WebP q74), generated `thumb.webp` (600 px), removed originals/Zone.Identifier files.
+- Added frontmatter (title, slug, year, subtitle, client, roles, thumb) and the six images in
+  order to `content/projects/numina.md`; already listed last in `content/projects.json`.
+
 ## 2026-12-20 — Riverkeeper image update
 
 - Converted the new real-time monitoring screenshot to `09.webp` (1200 px WebP q74),

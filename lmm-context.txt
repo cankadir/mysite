@@ -1,0 +1,46 @@
+
+
+I am trying to write my bio. I want it to sound sincere. My proffessional bg is a bit odd, but from the right perspective can sound positive. 
+
+    I was trained and did pracice as an architect in the past, so I ma design oriented
+    I enjoy civi subject especially around urban topics, maybe be cause of architecture
+    My data science expericne is very self thought, I did not finish a CS degree, but did work on many DS projects. 
+    Also do a lot of GIS work
+
+
+Here is what I have so far, what do you think, can you help me fill the gaps and tie things together. Also can be a bit shorter->
+
+I am a data scientist and co-founder of Studio 2263, a data and design studio in Brooklyn, NYC. My work focuses on subjects concerning urban, environmental and civic topics, using data to …… I enjoy learning about new subjects and methods with every project and exploring novel ways to present this information.
+
+For 15 years I have been working on many spatial analyses, maps, data portals, and reports for researchers, agencies, and non-profits. Some of my recent work are a  for Riverkeeper, a  covering 30 cities for the NYU Marron Institute, analysis and reporting on  in NYC, and a resource portal for the Thrive Regional Partnership.
+
+My background in architecture motivates me to evaluate problems through a design lens (This sentence doesn’t work). NEEDS A GOOD CONNECTION HERE .To further this interest for the past 9 years I have been co-organizing the  as a part of the Open Data Week, where me and my collaborators have been exploring the role of data as inspiration for artistic creativity. 
+
+Prior to Studio 2263 I was the lead data scientist at Numina, a Brooklyn based mobility start-up where I was focused on improving the analytical methods used in data processing and the Interim Director of  at the Pratt institute focusing community based mapping projects. I also teach courses on data visualization and mapping at the Pratt Institute and the School of Visual Arts. My classes are usually deep dives into urban subjects through data.
+
+I think the strongest way to tie this together is to present your background as an intersection of design, urbanism, and data science, rather than as a somewhat unconventional path into data science.
+
+Your architectural training is not just an interesting biographical detail. It explains your interest in spatial problems, your design sensibility, and your interest in communicating complex information. Similarly, your self-taught data science background doesn't need to be explained or defended. Your 15 years of work demonstrate your expertise more convincingly than a degree would.
+
+I'd also avoid making the bio sound too much like a list of projects and positions. Here's how I'd bring it together:
+Revised bio
+
+I am a data scientist and co-founder of Studio 2263, a data and design studio in Brooklyn, NYC. My work focuses on urban, environmental, and civic subjects, using data, spatial analysis, and visualization to better understand complex issues and make information more accessible. I enjoy learning about new subjects and methods through each project, and exploring creative ways to analyze and communicate information.
+
+For the past 15 years, I have worked on a wide range of spatial analyses, maps, data portals, and reports for researchers, public agencies, and non-profits. Recent projects include a water quality data portal for Riverkeeper, a public transit atlas covering 30 cities for the NYU Marron Institute, research and reporting on flooding in NYC, and a resource portal for the Thrive Regional Partnership.
+
+My background in architecture continues to shape how I approach data and research. It has given me an enduring interest in cities and the built environment, as well as a design-oriented approach to problem solving. I am particularly interested in the intersection of data, design, and creative practice. For the past nine years, I have co-organized Data Through Design, part of NYC Open Data Week, where my collaborators and I explore how data can serve as inspiration and material for artistic expression.
+
+Prior to co-founding Studio 2263, I was the lead data scientist at Numina, a Brooklyn-based mobility startup, where I worked on improving analytical methods for processing mobility data. I also served as Interim Director of the Spatial Analysis and Visualization Initiative at Pratt Institute, focusing on community-based mapping projects. I currently teach courses in data visualization and mapping at Pratt Institute and the School of Visual Arts, often using urban subjects as a way to explore data and analytical methods.
+A few thoughts on the positioning
+
+Three things I'd emphasize:
+
+1. Don't apologize for the unconventional data science background. Being self-taught, coming from architecture, and having accumulated expertise through actual projects is a perfectly legitimate professional trajectory. I wouldn't mention the unfinished CS degree at all.
+
+2. Architecture is the connecting thread. Rather than saying it makes you design-oriented, I think the more interesting point is that it gave you a way of looking at the world: spatially, visually, and in terms of relationships between systems and people.
+
+3. Civic and urban interests are a genuine specialization. You're not simply a data scientist who happens to work on urban projects. Your interest in cities, public space, infrastructure, and the environment informs the kinds of questions you choose to work on.
+
+One further suggestion: I'd consider shortening the last two paragraphs if this is intended for a website or conference speaker bio. The first three paragraphs already establish a fairly distinctive professional identity.
+

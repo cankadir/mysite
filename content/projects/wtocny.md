@@ -14,7 +14,7 @@ topics: Conservation & Stewardship
 types: Spatial Analysis & Data Science, Cartography & Data Visualization, Exhibitions & Installations
 thumb: assets/projects/wtocny/thumb.webp
 ---
-The Stewardship Mapping and Assessment Project (STEW-MAP) is applied research by the USDA Forest Service that inventories civic groups caring for their local environment, maps where they work, and visualizes their social networks. It has been used in more than a dozen places around the world, including many informal groups that don't have websites of their own. STEW-MAP databases and interactive maps allow land managers, community organizations, non-profits, and the public to see where environmental stewardship groups are working in a particular landscape of interest. This community organizing tool can be applied to strengthen capacity, promote engagement with on-the-ground projects, and build more effective partnerships among stakeholders.
+The Stewardship Mapping and Assessment Project (STEW-MAP) is a USDA Forest Service research project that documents civic groups caring for their local environment, maps where they work, and shows how they’re connected. The project has been used in more than a dozen places around the world and includes informal groups that don’t have websites of their own. Its maps help land managers, community organizations, and the public find groups working in their area.
 
 We analyzed and mapped the survey data for New York City and designed the maps for Who Takes Care of New York, an exhibition at the Queens Museum. Through maps, art, and storytelling, the exhibition showed the range of civic groups caring for the city's environment and invited visitors to see their own capacity to make lasting change in their neighborhoods.
 
